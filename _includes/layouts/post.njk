@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }} · Beany Blog</title>
+    <meta name="description" content="{{ description }}">
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body>
+    <main class="main-container page-layout article-layout">
+      <article class="article-container">
+        <a class="back-link" href="/">← All posts</a>
+        <header class="article-header">
+          <p class="eyebrow">Blog post</p>
+          <h1>{{ title }}</h1>
+          <p class="intro">{{ description }}</p>
+        </header>
+        <div class="article-content">
+          {{ content | safe }}
+        </div>
+      </article>
+
+      <aside class="sidebar-container" aria-labelledby="sidebar-heading">
+        <img class="sidebar-image" src="/assets/images/beany.jpg" alt="Cute green bean characters nestled in a pod">
+        <h2 id="sidebar-heading">Around the web</h2>
+        <ul class="sidebar-links">
+          <li><a href="https://github.com/">GitHub</a></li>
+          <li><a href="https://www.youtube.com/">YouTube</a></li>
+          <li><a href="https://www.11ty.dev/">Eleventy</a></li>
+        </ul>
+      </aside>
+    </main>
+  </body>
+</html>
