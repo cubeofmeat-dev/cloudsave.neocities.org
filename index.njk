@@ -1,6 +1,7 @@
 ---
-title: Beany Blog
+title: cloudsave
 ---
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -18,7 +19,6 @@ title: Beany Blog
           <h1>{{ title }}</h1>
           <p class="intro">A place for things I’m learning, making, and thinking about.</p>
         </header>
-
         <section class="posts-container" aria-labelledby="posts-heading">
           <h2 id="posts-heading">Latest posts</h2>
           <div class="post-list">
@@ -29,19 +29,26 @@ title: Beany Blog
                 <a class="read-more-button" href="{{ post.url }}" aria-label="Read more: {{ post.data.title }}">Read more</a>
               </article>
             {% else %}
-              <p>No posts yet. Add a Markdown file in the <code>posts</code> folder to get started.</p>
+              <p>No posts yet. Add a Markdown file in the
+                <code>posts</code>
+                folder to get started.</p>
             {% endfor %}
           </div>
         </section>
       </div>
-
       <aside class="sidebar-container" aria-labelledby="sidebar-heading">
         <img class="sidebar-image" src="/assets/images/beany.jpg" alt="Cute green bean characters nestled in a pod">
         <h2 id="sidebar-heading">Around the web</h2>
         <ul class="sidebar-links">
-          <li><a href="https://github.com/">GitHub</a></li>
-          <li><a href="https://www.youtube.com/">YouTube</a></li>
-          <li><a href="https://www.11ty.dev/">Eleventy</a></li>
+          <li>
+            <a href="https://github.com/">GitHub</a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/">YouTube</a>
+          </li>
+          <li>
+            <a href="https://www.11ty.dev/">Eleventy</a>
+          </li>
         </ul>
       </aside>
     </main>
