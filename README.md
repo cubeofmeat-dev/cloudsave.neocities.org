@@ -2,9 +2,9 @@
 
 cloudsave official fan site
 
-## Beany Blog
+## Cloudsave
 
-A minimal Eleventy blog starter with one homepage, one post layout, and one example post.
+A minimal Eleventy blog starter for the cloudsave fan site with one homepage, one post layout, and one example post.
 
 ## Get started
 
