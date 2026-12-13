@@ -10,6 +10,6 @@ Hello! Personal chef here!
 
 I love cooking up recipes with you!
 
-Even if I just make my sous chef do all the heavy lifting!
+Even if I just make my line cooks do all the heavy lifting!
 
 _Happy Cooking!_

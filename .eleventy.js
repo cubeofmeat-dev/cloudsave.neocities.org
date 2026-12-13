@@ -4,6 +4,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("posts", (collectionApi) => {
     return collectionApi
       .getFilteredByGlob("posts/*.md")
+      .filter((item) => !item.data.eleventyExcludeFromCollections)
       .sort((a, b) => b.date - a.date);
   });
 
