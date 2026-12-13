@@ -3,10 +3,10 @@
 cloudsave official fan site
 
 ## For the Sous
-### Create a post
+### Create a post from the template
 
 1. **Copy the template.**
-   - **a.** In your browser editor, open `posts/hello-world.md`.
+   - **a.** In your browser editor, open `posts/post-template.md`.
    - **b.** Copy it to a new file in `posts/`, for example `posts/my-first-post.md`.
 
 2. **Fill in the front matter** at the top of your new file. It starts and ends with `---`. For example:
