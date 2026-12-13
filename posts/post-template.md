@@ -3,7 +3,7 @@ title: Your post title
 description: A short summary shown on the homepage.
 date: 2026-12-12
 # Be sure to update the link for each blog, leaving /posts/ as the parent page.
-permalink: /posts/hello-world/
+permalink: /posts/post-template/
 # Template settings: leave these as shown. When you copy this file for a real
 # post, change the exclusion to false so it appears in the post collection.
 eleventyExcludeFromCollections: true
