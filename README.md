@@ -2,6 +2,8 @@
 
 cloudsave official fan site
 
+_Want something more delicious, but cant quite get it? Check with the chef!_
+
 ## For the Sous
 ### Create a post from the template
 
