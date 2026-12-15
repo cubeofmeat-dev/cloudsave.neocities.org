@@ -7,14 +7,14 @@ permalink: /info/
 eleventyExcludeFromCollections: true
 ---
 
-currently:
+currently:<br/>
+<br/>
+watching: from (2022)<br/>
+reading: the bluest eye (1970)<br/>
+playing: apple crumble (2026) / deadlock (?) / love & deepspace (2024)<br/>
+thinking about: digger (2026)<br/>
 
-watching: from (2022)
-reading: the bluest eye (1970)
-playing: apple crumble (2026) / deadlock (?) / love & deepspace (2024)
-thinking about: digger (2026)
-
-questions & suggestions?
-click [here](https://cloudsaveqna.straw.page).
-thanks.
-![loran pilot](/assets/images/loran_pilot.gif)
+questions & suggestions?<br/>
+click [here](https://cloudsaveqna.straw.page).<br/>
+thanks.<br/>
+![loran pilot](/assets/images/loran_pilot.gif)<br/>
