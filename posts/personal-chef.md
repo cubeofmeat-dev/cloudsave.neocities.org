@@ -4,6 +4,7 @@ description: Sitting at our too small of desk, collaborating on the future.
 date: 2026-12-11
 layout: layouts/post.njk
 permalink: /posts/personal-chef/
+eleventyExcludeFromCollections: true
 ---
 
 Hello! Personal chef here!
