@@ -1,6 +1,6 @@
 ---
 title: disconnecting to reconnect.
-description: Deleting social media, using a dumb phone, creating a personal website. Going _"offline"_.
+description: Deleting social media, using a dumb phone, creating a personal website. Going "offline".
 date: 2026-12-12
 # Be sure to update the link for each blog, leaving /posts/ as the parent page.
 permalink: /posts/disconnect/
@@ -28,4 +28,4 @@ Sincerely,
 
 cloud. 
 
-<img src="/assets/images/loran_moe.png" style="display: block;" />
+<img src="/assets/images/loran_moe.png" style="display: block; max-width: 100%; height: auto;" />
